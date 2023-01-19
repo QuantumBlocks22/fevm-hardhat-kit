@@ -46,7 +46,7 @@ task(
             gasLimit: 1000000000,
             maxPriorityFeePerGas: priorityFee
         })
-        let result = BigInt(await filecoinMarketConsumer.dealLabel()).toString()
+        
         console.log("Complete! Please wait about a minute before reading state!" )
     })
   
