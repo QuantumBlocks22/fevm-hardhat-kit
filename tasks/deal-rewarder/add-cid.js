@@ -5,7 +5,7 @@ task(
     "add-cid",
     "Adds a CID (should be a piece ID) of data that you would like to put a storage bounty on."
   )
-    .addParam("contract", "The address of the FilecoinMarketConsumer contract")
+    .addParam("contract", "The address of the DealRewarder contract")
     .addParam("cid", "The piece CID of the data you want to put up a bounty for")
     .addParam("size", "Size of the data you are putting a bounty on")
     .setAction(async (taskArgs) => {
